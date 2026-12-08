@@ -1,3 +1,4 @@
+﻿import CrudPanel from './CrudPanel.jsx';
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
 
@@ -312,8 +313,10 @@ function App() {
       )}
       <AgentPanel />
       <DocumentRegistration />
+      <CrudPanel />
     </main>
   );
 }
 
 createRoot(document.getElementById('root')).render(<App />);
+
